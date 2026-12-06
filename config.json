@@ -1,0 +1,240 @@
+{
+  "timezone": "Asia/Shanghai",
+  "days_ahead": 2,
+  "espn_leagues": [
+    {
+      "path": "soccer/eng.1",
+      "name": "英超",
+      "cat": "ball",
+      "sport": "足球"
+    },
+    {
+      "path": "soccer/esp.1",
+      "name": "西甲",
+      "cat": "ball",
+      "sport": "足球"
+    },
+    {
+      "path": "soccer/ita.1",
+      "name": "意甲",
+      "cat": "ball",
+      "sport": "足球"
+    },
+    {
+      "path": "soccer/ger.1",
+      "name": "德甲",
+      "cat": "ball",
+      "sport": "足球"
+    },
+    {
+      "path": "soccer/fra.1",
+      "name": "法甲",
+      "cat": "ball",
+      "sport": "足球"
+    },
+    {
+      "path": "soccer/uefa.champions",
+      "name": "欧冠",
+      "cat": "ball",
+      "sport": "足球"
+    },
+    {
+      "path": "basketball/nba",
+      "name": "NBA",
+      "cat": "ball",
+      "sport": "篮球"
+    },
+    {
+      "path": "football/nfl",
+      "name": "NFL",
+      "cat": "ball",
+      "sport": "美式橄榄球"
+    },
+    {
+      "path": "baseball/mlb",
+      "name": "MLB",
+      "cat": "ball",
+      "sport": "棒球"
+    },
+    {
+      "path": "hockey/nhl",
+      "name": "NHL",
+      "cat": "ball",
+      "sport": "冰球"
+    },
+    {
+      "path": "racing/irl",
+      "name": "INDYCAR",
+      "cat": "auto",
+      "sport": "赛车"
+    },
+    {
+      "path": "tennis/atp",
+      "name": "ATP",
+      "cat": "racket",
+      "sport": "网球"
+    },
+    {
+      "path": "tennis/wta",
+      "name": "WTA",
+      "cat": "racket",
+      "sport": "网球"
+    },
+    {
+      "path": "golf/pga",
+      "name": "PGA",
+      "cat": "racket",
+      "sport": "高尔夫"
+    },
+    {
+      "path": "mma/ufc",
+      "name": "UFC",
+      "cat": "fight",
+      "sport": "综合格斗"
+    },
+    {
+      "path": "soccer/uefa.europa",
+      "name": "欧联杯",
+      "cat": "ball",
+      "sport": "足球"
+    },
+    {
+      "path": "soccer/usa.1",
+      "name": "MLS",
+      "cat": "ball",
+      "sport": "足球"
+    },
+    {
+      "path": "basketball/wnba",
+      "name": "WNBA",
+      "cat": "ball",
+      "sport": "篮球"
+    },
+    {
+      "path": "soccer/chn.1",
+      "name": "中超",
+      "cat": "ball",
+      "sport": "足球"
+    },
+    {
+      "path": "soccer/afc.champions",
+      "name": "亚冠精英",
+      "cat": "ball",
+      "sport": "足球"
+    },
+    {
+      "path": "soccer/eng.2",
+      "name": "英冠",
+      "cat": "ball",
+      "sport": "足球"
+    },
+    {
+      "path": "basketball/euroleague",
+      "name": "欧洲篮球",
+      "cat": "ball",
+      "sport": "篮球"
+    },
+    {
+      "path": "football/college-football",
+      "name": "NCAA 橄榄球",
+      "cat": "ball",
+      "sport": "美式橄榄球"
+    }
+  ],
+  "major_events": [
+    {
+      "name": "洛杉矶奥运会",
+      "en": "LA28 Olympic Games",
+      "start": "2028-07-14",
+      "end": "2028-07-30",
+      "place": "美国·洛杉矶",
+      "cat": "奥运"
+    },
+    {
+      "name": "洛杉矶残奥会",
+      "en": "LA28 Paralympic Games",
+      "start": "2028-08-15",
+      "end": "2028-08-27",
+      "place": "美国·洛杉矶",
+      "cat": "残奥"
+    },
+    {
+      "name": "亚洲杯（沙特）",
+      "en": "AFC Asian Cup 2027",
+      "start": "2027-12-23",
+      "end": "2028-01-21",
+      "place": "沙特·利雅得/吉达/胡拜尔",
+      "cat": "足球"
+    },
+    {
+      "name": "女足世界杯（巴西）",
+      "en": "FIFA Women's World Cup 2027",
+      "start": "2027-06-24",
+      "end": "2027-07-25",
+      "place": "巴西",
+      "cat": "足球"
+    }
+  ],
+  "f1": {
+    "enabled": true
+  },
+  "lol_esports": {
+    "enabled": false,
+    "api_key": "0TvQnueqKa5mxJntVWt0w4LpLfEkrV1Ta8rQBb9Z"
+  },
+  "pandascore_token": "",
+  "bo3": {
+    "enabled": true
+  },
+  "racing_series": [
+    {
+      "slug": "motogp",
+      "cn": "MotoGP"
+    },
+    {
+      "slug": "wec",
+      "cn": "WEC"
+    },
+    {
+      "slug": "imsa",
+      "cn": "IMSA"
+    },
+    {
+      "slug": "nascar",
+      "cn": "NASCAR Cup"
+    },
+    {
+      "slug": "wrc",
+      "cn": "WRC"
+    },
+    {
+      "slug": "indy",
+      "cn": "IndyCar"
+    },
+    {
+      "slug": "f2",
+      "cn": "F2"
+    },
+    {
+      "slug": "fe",
+      "cn": "Formula E"
+    },
+    {
+      "slug": "wsbk",
+      "cn": "WorldSBK"
+    },
+    {
+      "slug": "elms",
+      "cn": "ELMS"
+    },
+    {
+      "slug": "gtwce",
+      "cn": "GTWC 欧洲"
+    },
+    {
+      "slug": "truck",
+      "cn": "NASCAR Truck"
+    }
+  ],
+  "results_hours_back": 30
+}

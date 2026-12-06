@@ -1,0 +1,15 @@
+{
+  "name": "sports-daily",
+  "version": "2.0.0",
+  "description": "体育日刊 · 样式与交互源码构建（SCSS + TypeScript）",
+  "type": "commonjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch:css": "sass --watch src/style.scss build/style.css --style=compressed --no-source-map",
+    "watch:js": "esbuild src/app.ts --bundle --format=iife --target=es2017 --outfile=build/app.js --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "sass": "^1.108.2"
+  }
+}

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>版式定稿稿 · 体育日刊大全表</title>
+<style>
+  :root{
+    --bg:#08090c;--bg-soft:#0e1015;--panel:#12141b;--panel-2:#171a22;
+    --line:rgba(255,255,255,.075);--line-strong:rgba(255,255,255,.14);
+    --text:#eef1f6;--dim:#9aa3b2;--dimmer:#606a7a;
+    --lime:#ccff3f;--live:#ff4a3d;
+    --ball:#4da3ff;--auto:#ff7a45;--esport:#b98cff;--fight:#ff5c7a;--racket:#2fd6a8;--major:#ffcf4d;
+    --r:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--bg);color:var(--text);
+    font-family:"Inter","SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;padding-bottom:60px;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:radial-gradient(900px 420px at 12% -8%,rgba(204,255,63,.10),transparent 60%),
+               radial-gradient(700px 380px at 92% 0%,rgba(77,163,255,.09),transparent 62%);
+  }
+  .wrap{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:0 24px}
+
+  .draftbar{margin:16px 0 0;border:1px dashed rgba(204,255,63,.4);background:rgba(204,255,63,.055);border-radius:10px;padding:10px 14px;font-size:11.5px;color:var(--lime);letter-spacing:.04em;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .draftbar b{font-weight:800;letter-spacing:.13em}
+  .draftbar span{color:var(--dim)}
+
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 10px;border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:11px}
+  .mark{width:30px;height:30px;border-radius:9px;background:var(--lime);display:grid;place-items:center;color:#0a0c0a;font-weight:800;font-size:15px;letter-spacing:-.5px}
+  .brand b{font-size:15px;letter-spacing:.14em;font-weight:700}
+  .brand span{font-size:11px;color:var(--dimmer);letter-spacing:.18em;font-weight:600}
+  .topmeta{display:flex;align-items:center;gap:18px;font-size:12px;color:var(--dim)}
+  .topmeta i{font-style:normal;display:inline-flex;align-items:center;gap:6px}
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime)}
+
+  .hero{padding:30px 0 20px}
+  .kicker{font-size:11px;letter-spacing:.28em;color:var(--lime);font-weight:700;margin-bottom:12px}
+  h1{font-size:clamp(36px,6vw,56px);line-height:1;letter-spacing:-.035em;font-weight:800}
+  h1 em{font-style:normal;color:var(--dimmer);font-weight:500;font-size:.42em;letter-spacing:.02em;display:block;margin-top:12px}
+  .hero-sub{margin-top:14px;font-size:13px;color:var(--dim);max-width:60ch}
+
+  .nav{position:sticky;top:0;z-index:20;padding:11px 0;margin:10px 0 0;background:linear-gradient(180deg,rgba(8,9,12,.97),rgba(8,9,12,.85));backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .navin{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .nb{appearance:none;border:1px solid var(--line-strong);background:transparent;color:var(--dim);font-family:inherit;font-size:12.5px;font-weight:600;padding:7px 15px;border-radius:100px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:.18s}
+  .nb:hover{color:var(--text);border-color:rgba(255,255,255,.3)}
+  .nb.on{background:var(--text);color:#0a0c0a;border-color:var(--text)}
+  .nb .c{font-variant-numeric:tabular-nums;opacity:.55;font-size:11px}
+  .navhint{margin-left:auto;font-size:10.5px;color:var(--dimmer);letter-spacing:.06em}
+
+  .day{margin-top:38px;scroll-margin-top:66px}
+  .dayhead{display:flex;align-items:baseline;gap:14px;padding-bottom:12px;border-bottom:1px solid var(--line-strong)}
+  .dayhead h2{font-size:19px;font-weight:700;letter-spacing:-.01em}
+  .dayhead .d{font-size:12.5px;color:var(--dimmer);font-variant-numeric:tabular-nums;letter-spacing:.06em}
+  .dayhead .cnt{margin-left:auto;font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+  .dayhead .tag{font-size:9px;font-weight:800;letter-spacing:.12em;color:#0a0c0a;background:var(--lime);padding:2px 7px;border-radius:4px}
+
+  .grid{margin-top:6px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.012),transparent)}
+  .thead,.ev{display:grid;grid-template-columns:76px 108px 1fr 112px;gap:14px;align-items:center;padding:0 16px}
+  .thead{height:38px;background:rgba(255,255,255,.022);border-bottom:1px solid var(--line-strong);font-size:10px;letter-spacing:.14em;color:var(--dimmer);font-weight:700}
+  .thead span:nth-child(1),.thead span:nth-child(4){text-align:right}
+
+  .catrow{display:flex;align-items:center;gap:10px;padding:11px 16px;background:linear-gradient(90deg,var(--tint),transparent 55%);border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line);position:relative}
+  .catrow::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--c)}
+  .catrow .ic{color:var(--c);font-size:11px}
+  .catrow b{font-size:13px;font-weight:750;letter-spacing:.04em;color:var(--c)}
+  .catrow .sub{font-size:10.5px;color:var(--dimmer);letter-spacing:.04em;margin-left:2px}
+  .catrow .n{margin-left:auto;font-size:11px;color:var(--dim);font-variant-numeric:tabular-nums}
+  .catrow[data-cat="ball"]{--c:var(--ball);--tint:rgba(77,163,255,.07)}
+  .catrow[data-cat="auto"]{--c:var(--auto);--tint:rgba(255,122,69,.07)}
+  .catrow[data-cat="esport"]{--c:var(--esport);--tint:rgba(185,140,255,.07)}
+  .catrow[data-cat="fight"]{--c:var(--fight);--tint:rgba(255,92,122,.07)}
+  .catrow[data-cat="racket"]{--c:var(--racket);--tint:rgba(47,214,168,.07)}
+
+  .subrow{display:flex;align-items:center;gap:8px;padding:7px 16px 5px 30px;font-size:10.5px;font-weight:700;letter-spacing:.1em;color:var(--dim)}
+  .subrow::before{content:"";width:10px;height:1px;background:var(--dimmer);opacity:.6}
+  .subrow .c{color:var(--dimmer);font-weight:600;font-variant-numeric:tabular-nums}
+
+  .ev{min-height:49px;border-bottom:1px solid var(--line);transition:background .16s;position:relative}
+  .ev:last-child{border-bottom:0}
+  .ev:hover{background:rgba(255,255,255,.025)}
+  .t{font-variant-numeric:tabular-nums;font-feature-settings:"tnum";font-size:14.5px;font-weight:650;text-align:right;color:var(--text)}
+  .t small{display:block;font-size:9px;color:var(--dimmer);font-weight:600;margin-top:1px}
+  .pj{font-size:11px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mt{font-size:15px;font-weight:620;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mt .vs{color:var(--dimmer);font-weight:500;font-size:11px;letter-spacing:.12em;margin:0 7px;text-transform:uppercase}
+  .meta{font-size:10.5px;color:var(--dimmer);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .rt{display:flex;align-items:center;gap:10px;justify-content:flex-end}
+  .score{font-variant-numeric:tabular-nums;font-size:14px;font-weight:700}
+  .badge{font-size:10px;font-weight:700;letter-spacing:.1em;color:#7c8697;white-space:nowrap}
+  .badge.live{color:#fff;background:var(--live);padding:4px 8px;border-radius:6px;display:inline-flex;align-items:center;gap:5px}
+  .badge.live::before{content:"";width:5px;height:5px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+  .badge.done{color:var(--dimmer)}
+  .badge.tbd{color:var(--major)}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+
+  .note{margin-top:40px;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
+  .note h3{font-size:12px;letter-spacing:.14em;color:var(--lime);margin-bottom:10px}
+  .note ul{margin:0;padding-left:18px;font-size:12px;color:var(--dim);line-height:1.9}
+  .note b{color:var(--text);font-weight:600}
+
+  @media(max-width:760px){
+    body{overflow-x:hidden}
+    .wrap{padding:0 14px}
+    .topbar{gap:8px;align-items:flex-start}
+    .brand b{font-size:13px}
+    .brand span{font-size:8.5px}
+    .mark{width:26px;height:26px;font-size:13px;border-radius:8px}
+    .topmeta{font-size:10px;gap:6px;padding-top:4px}
+    .topmeta i:last-child{display:none}
+    .navhint{display:none}
+    .nb{font-size:11.5px;padding:6px 12px}
+    .thead{display:none}
+    .thead,.ev{grid-template-columns:56px 1fr 86px;gap:0 10px;padding:0 12px}
+    .ev{grid-template-areas:"t pj rt" "mid mid rt";padding-top:10px;padding-bottom:10px;row-gap:2px}
+    .t{grid-area:t;font-size:13px;text-align:left}
+    .pj{grid-area:pj;font-size:10px;align-self:center}
+    .mid{grid-area:mid;min-width:0}.mt{font-size:14px}
+    .rt{grid-area:rt;gap:6px}
+    .score{font-size:12px}
+    .badge{font-size:9px}
+    .meta{display:none}
+    .catrow{padding:10px 12px}
+    .subrow{padding-left:20px}
+    .dayhead h2{font-size:17px}
+    .dayhead .d{font-size:11px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="draftbar"><b>版式定稿稿</b><span>以下赛事名称与比分为示意数据，仅用于确认结构，不参与正式抓取与更新。</span></div>
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">S</div>
+      <div><b>体育日刊</b><br><span>DAILY SPORTS BOARD</span></div>
+    </div>
+    <div class="topmeta"><i><span class="dot"></span>更新于 20:49</i><i>北京时间 UTC+8</i></div>
+  </div>
+
+  <div class="hero">
+    <div class="kicker">TODAY'S LINEUP · 今日赛程</div>
+    <h1>12月6日<em>周日 · 2026 · 示意版式</em></h1>
+    <div class="hero-sub">一张表看全当天赛事：先按<b>今天 / 明天 / 过时</b>分区，再按<b>大类 → 项目</b>两级归拢。</div>
+  </div>
+
+  <div class="nav">
+    <div class="navin">
+      <a class="nb on" href="#today">今天<span class="c">12</span></a>
+      <a class="nb" href="#tomorrow">明天<span class="c">24</span></a>
+      <a class="nb" href="#past">过时<span class="c">18</span></a>
+      <span class="navhint">点击跳转 · 表内按项目归拢</span>
+    </div>
+  </div>
+
+  <!-- ==================== 今天 ==================== -->
+  <section class="day" id="today">
+    <div class="dayhead"><h2>今天</h2><span class="d">12 月 6 日 · 周日</span><span class="tag">TODAY</span><span class="cnt">12 场</span></div>
+    <div class="grid">
+      <div class="thead"><span>时间</span><span>项目</span><span>赛事 / 对阵</span><span>比分 · 状态</span></div>
+
+      <div class="catrow" data-cat="ball"><span class="ic">◉</span><b>球类</b><span class="sub">6 场</span><span class="n">足球 · 篮球 · 棒球 · 冰球 · 高尔夫</span></div>
+      <div class="subrow">足球 <span class="c">3 场</span></div>
+      <div class="ev"><div class="t">21:00</div><div class="pj">足球</div><div class="mid"><div class="mt">阿森纳<span class="vs">vs</span>曼城</div><div class="meta">英超 · 酋长球场</div></div><div class="rt"><span class="score">1 : 0</span><span class="badge live">进行中</span></div></div>
+      <div class="ev"><div class="t">23:30</div><div class="pj">足球</div><div class="mid"><div class="mt">皇家马德里<span class="vs">vs</span>巴塞罗那</div><div class="meta">西甲 · 伯纳乌</div></div><div class="rt"><span class="badge">未开始</span></div></div>
+      <div class="ev"><div class="t">03:45<small>次日</small></div><div class="pj">足球</div><div class="mid"><div class="mt">国际米兰<span class="vs">vs</span>尤文图斯</div><div class="meta">意甲 · 梅阿查</div></div><div class="rt"><span class="badge">未开始</span></div></div>
+      <div class="subrow">篮球 <span class="c">2 场</span></div>
+      <div class="ev"><div class="t">08:30</div><div class="pj">篮球</div><div class="mid"><div class="mt">凯尔特人<span class="vs">vs</span>湖人</div><div class="meta">NBA · 常规赛</div></div><div class="rt"><span class="score">108 : 102</span><span class="badge done">完场</span></div></div>
+      <div class="ev"><div class="t">11:00</div><div class="pj">篮球</div><div class="mid"><div class="mt">辽宁本钢<span class="vs">vs</span>广东宏远</div><div class="meta">CBA · 常规赛</div></div><div class="rt"><span class="badge">未开始</span></div></div>
+      <div class="subrow">棒球 <span class="c">1 场</span></div>
+      <div class="ev"><div class="t">09:10</div><div class="pj">棒球</div><div class="mid"><div class="mt">纽约洋基<span class="vs">vs</span>波士顿红袜</div><div class="meta">MLB · 常规赛</div></div><div class="rt"><span class="badge">未开始</span></div></div>
+
+      <div class="catrow" data-cat="auto"><span class="ic">◈</span><b>赛车</b><span class="sub">3 场</span><span class="n">方程式 · 拉力 · GT / 耐力</span></div>
+      <div class="subrow">方程式 <span class="c">1 场</span></div>
+      <div class="ev"><div class="t">21:00</div><div class="pj">方程式</div><div class="mid"><div class="mt">F1 阿布扎比大奖赛 · 正赛</div><div class="meta">亚斯码头赛道 · 58 圈</div></div><div class="rt"><span class="badge">未开始</span></div></div>
+      <div class="subrow">拉力 <span class="c">1 场</span></div>
+      <div class="ev"><div class="t">18:00</div><div class="pj">拉力</div><div class="mid"><div class="mt">WRC 希腊站 · SS12 特殊赛段</div><div class="meta">拉各斯 · 砂石路面</div></div><div class="rt"><span class="badge done">已结束</span></div></div>
+      <div class="subrow">GT / 耐力 <span class="c">1 场</span></div>
+      <div class="ev"><div class="t">22:00</div><div class="pj">GT / 耐力</div><div class="mid"><div class="mt">WEC 巴林 8 小时耐力赛 · 正赛</div><div class="meta">巴林国际赛道 · 多级别</div></div><div class="rt"><span class="badge">未开始</span></div></div>
+
+      <div class="catrow" data-cat="esport"><span class="ic">▣</span><b>电竞</b><span class="sub">2 场</span><span class="n">CS2 · 英雄联盟</span></div>
+      <div class="subrow">CS2 <span class="c">1 场</span></div>
+      <div class="ev"><div class="t">20:00</div><div class="pj">CS2</div><div class="mid"><div class="mt">Natus Vincere<span class="vs">vs</span>FaZe</div><div class="meta">PGL Major 新加坡 · Bo3</div></div><div class="rt"><span class="score">1 : 1</span><span class="badge live">进行中</span></div></div>
+      <div class="subrow">英雄联盟 <span class="c">1 场</span></div>
+      <div class="ev"><div class="t">17:00</div><div class="pj">英雄联盟</div><div class="mid"><div class="mt">T1<span class="vs">vs</span>Gen.G</div><div class="meta">LCK · 常规赛 Bo3</div></div><div class="rt"><span class="score">2 : 0</span><span class="badge done">完场</span></div></div>
+
+      <div class="catrow" data-cat="fight"><span class="ic">◆</span><b>格斗</b><span class="sub">1 场</span></div>
+      <div class="ev"><div class="t">10:00</div><div class="pj">综合格斗</div><div class="mid"><div class="mt">UFC 322 · 主赛</div><div class="meta"> Madison Square Garden</div></div><div class="rt"><span class="badge tbd">时间待定</span></div></div>
+    </div>
+  </section>
+
+  <!-- ==================== 明天 ==================== -->
+  <section class="day" id="tomorrow">
+    <div class="dayhead"><h2>明天</h2><span class="d">12 月 7 日 · 周一</span><span class="tag">TOMORROW</span><span class="cnt">24 场</span></div>
+    <div class="grid">
+      <div class="thead"><span>时间</span><span>项目</span><span>赛事 / 对阵</span><span>比分 · 状态</span></div>
+      <div class="catrow" data-cat="ball"><span class="ic">◉</span><b>球类</b><span class="sub">16 场</span><span class="n">足球 · 篮球 · 冰球 · 美式橄榄球</span></div>
+      <div class="subrow">足球 <span class="c">8 场</span></div>
+      <div class="ev"><div class="t">20:00</div><div class="pj">足球</div><div class="mid"><div class="mt">利物浦<span class="vs">vs</span>切尔西</div><div class="meta">英超 · 安菲尔德</div></div><div class="rt"><span class="badge">未开始</span></div></div>
+      <div class="ev"><div class="t">22:15</div><div class="pj">足球</div><div class="mid"><div class="mt">马德里竞技<span class="vs">vs</span>塞维利亚</div><div class="meta">西甲 · 大都会球场</div></div><div class="rt"><span class="badge">未开始</span></div></div>
+      <div class="subrow">篮球 <span class="c">5 场</span></div>
+      <div class="ev"><div class="t">08:00</div><div class="pj">篮球</div><div class="mid"><div class="mt">勇士<span class="vs">vs</span>掘金</div><div class="meta">NBA · 常规赛</div></div><div class="rt"><span class="badge">未开始</span></div></div>
+      <div class="subrow">冰球 <span class="c">3 场</span></div>
+      <div class="ev"><div class="t">09:00</div><div class="pj">冰球</div><div class="mid"><div class="mt">底特律红翼<span class="vs">vs</span>波士顿棕熊</div><div class="meta">NHL · 常规赛</div></div><div class="rt"><span class="badge">未开始</span></div></div>
+      <div class="catrow" data-cat="auto"><span class="ic">◈</span><b>赛车</b><span class="sub">2 场</span><span class="n">摩托 · 方程式</span></div>
+      <div class="subrow">摩托 <span class="c">1 场</span></div>
+      <div class="ev"><div class="t">15:00</div><div class="pj">摩托</div><div class="mid"><div class="mt">MotoGP 瓦伦西亚站 · 正赛</div><div class="meta">里卡多·托尔莫赛道</div></div><div class="rt"><span class="badge">未开始</span></div></div>
+      <div class="subrow">方程式 <span class="c">1 场</span></div>
+      <div class="ev"><div class="t">18:00</div><div class="pj">方程式</div><div class="mid"><div class="mt">F2 阿布扎比站 · 冲刺赛</div><div class="meta">亚斯码头赛道</div></div><div class="rt"><span class="badge">未开始</span></div></div>
+      <div class="catrow" data-cat="esport"><span class="ic">▣</span><b>电竞</b><span class="sub">6 场</span><span class="n">CS2 · 无畏契约 · Dota 2</span></div>
+      <div class="subrow">CS2 <span class="c">3 场</span></div>
+      <div class="ev"><div class="t">19:00</div><div class="pj">CS2</div><div class="mid"><div class="mt">G2<span class="vs">vs</span>Vitality</div><div class="meta">ESL Challenger · Bo3</div></div><div class="rt"><span class="badge">未开始</span></div></div>
+    </div>
+  </section>
+
+  <!-- ==================== 过时 ==================== -->
+  <section class="day" id="past">
+    <div class="dayhead"><h2>过时</h2><span class="d">近 30 小时完赛 · 倒序</span><span class="tag">RESULTS</span><span class="cnt">18 场</span></div>
+    <div class="grid">
+      <div class="thead"><span>时间</span><span>项目</span><span>赛事 / 对阵</span><span>比分 · 状态</span></div>
+      <div class="catrow" data-cat="ball"><span class="ic">◉</span><b>球类</b><span class="sub">14 场</span></div>
+      <div class="subrow">足球 · 12 月 5 日 <span class="c">8 场</span></div>
+      <div class="ev"><div class="t">03:00</div><div class="pj">足球</div><div class="mid"><div class="mt">都灵<span class="vs">vs</span>热那亚</div><div class="meta">意甲 · 第 15 轮</div></div><div class="rt"><span class="score">1 : 1</span><span class="badge done">完场</span></div></div>
+      <div class="ev"><div class="t">01:30</div><div class="pj">足球</div><div class="mid"><div class="mt">皇家社会<span class="vs">vs</span>毕尔巴鄂竞技</div><div class="meta">西甲 · 第 15 轮</div></div><div class="rt"><span class="score">2 : 1</span><span class="badge done">完场</span></div></div>
+      <div class="subrow">篮球 <span class="c">4 场</span></div>
+      <div class="ev"><div class="t">11:00</div><div class="pj">篮球</div><div class="mid"><div class="mt">猛龙<span class="vs">vs</span>76人</div><div class="meta">NBA · 常规赛</div></div><div class="rt"><span class="score">98 : 104</span><span class="badge done">完场</span></div></div>
+      <div class="catrow" data-cat="esport"><span class="ic">▣</span><b>电竞</b><span class="sub">4 场</span></div>
+      <div class="subrow">英雄联盟 <span class="c">2 场</span></div>
+      <div class="ev"><div class="t">16:00</div><div class="pj">英雄联盟</div><div class="mid"><div class="mt">BLG<span class="vs">vs</span>JDG</div><div class="meta">LPL · 常规赛 Bo3</div></div><div class="rt"><span class="score">2 : 1</span><span class="badge done">完场</span></div></div>
+      <div class="subrow">CS2 <span class="c">2 场</span></div>
+      <div class="ev"><div class="t">15:00</div><div class="pj">CS2</div><div class="mid"><div class="mt">Astralis<span class="vs">vs</span>Spirit</div><div class="meta">PGL Major · Bo3</div></div><div class="rt"><span class="score">0 : 2</span><span class="badge done">完场</span></div></div>
+    </div>
+  </section>
+
+  <div class="note">
+    <h3>定稿要点 · 请确认</h3>
+    <ul>
+      <li><b>三大时间区</b>：今天 / 明天 / 过时，各自一张连续大表，去掉原来的「凌晨·上午·下午·晚间」切分。</li>
+      <li><b>两级归拢</b>：一级大类（球类 / 赛车 / 电竞 / 格斗）用通栏色条；二级项目（足球 / 篮球 / 方程式 / 拉力 / GT…）用缩进小标题。</li>
+      <li><b>四列</b>：时间 / 项目 / 赛事·对阵 / 比分·状态，沿用现有配色与字体。</li>
+      <li><b>待确认</b>：图中二级项目含「棒球」；若你原意是排球，请指出。赛车二级分类为方程式 / 拉力 / GT耐力 / 摩托 / 房车。</li>
+    </ul>
+  </div>
+
+</div>
+<script>
+(function(){
+  var links=document.querySelectorAll('.nb');
+  var secs=[].slice.call(document.querySelectorAll('.day'));
+  function sync(){
+    var y=window.scrollY+120, cur=0;
+    secs.forEach(function(s,i){ if(s.offsetTop<=y) cur=i; });
+    links.forEach(function(a,i){ a.classList.toggle('on', i===cur); });
+  }
+  window.addEventListener('scroll',sync,{passive:true});
+  links.forEach(function(a){
+    a.addEventListener('click',function(){
+      links.forEach(function(x){x.classList.remove('on');});
+      a.classList.add('on');
+    });
+  });
+})();
+</script>
+</body>
+</html>
